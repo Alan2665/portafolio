@@ -1,20 +1,147 @@
 /*INSERTAMOS FUENTES DE GOOGLE**/
 @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
-/*-------CSS VARIABLES-------*/
-:root{
---header-heigth: 3.5rem;
-/*-------colores-------*/
---primary-color:#4a4a4a;
---primary-color:#575757;
---linear-gradient:linear-gradient(54deg, rgba(96,96,96,0.7)34%,rgba(96,96,96,0.70));
---tittle-color:#4a4a4a;
---text-color:#555;
---text-color-alt:#999;
---bg-color:#fff;
---bg-color-alt:#e9ecef;
---border-color:#f1f1f1;
-/*fuente y tipografia*/
---roboto-font:'Roboto Mono',san-serif;
---mono-font:'Roboto Mono', monospace;
 
+/*-------CSS VARIABLES-------*/
+:root {
+    --header-heigth: 3.5rem;
+    /*-------colores-------*/
+    --primary-color: #4a4a4a;
+    --primary-color: #575757;
+    --linear-gradient: linear-gradient(54deg, rgba(96, 96, 96, 0.7)34%, rgba(96, 96, 96, 0.70));
+    --tittle-color: #4a4a4a;
+    --text-color: #555;
+    --text-color-alt: #999;
+    --bg-color: #fff;
+    --bg-color-alt: #e9ecef;
+    --border-color: #f1f1f1;
+
+    /*fuente y tipografia*/
+    --roboto-font: 'Roboto', san-serif;
+    --mono-font: 'Roboto Mono', monospace;
+    --fs-h1: 2.75rem;
+    --fs-h2: 2.25rem;
+    --fs-h2: 1.125rem;
+    --fs-base: 1rem;
+    --fs-sm: 0.87rem;
+    --fs-xs: 0.75rem:var(--bg-color)
+        /*----Font weight----*/
+        --medium:500;
+    --semibold: 600;
+    --bold: 700;
+}
+
+/*----css base--*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body,
+button,
+input,
+textarea {
+    font-family: var(--roboto-font);
+    font-size: var(--fs-base);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-break: 1.5rem;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--mono-font);
+    font-weight: var(--bold);
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    background: none;
+    outline: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+textarea,
+input {
+    background: none;
+    border: none;
+    outline: none;
+}
+
+/*----Estilos reusables----*/
+.container {
+    /*background: red;*/
+    max-width: 1140px;
+    margin: 0 auto;
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+}
+
+.grid {
+    display: grid;
+}
+
+.section {
+    padding-top: 3.75rem;
+    padding-bottom: 3.75rem;
+}
+
+/*----header----*/
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.nav {
+    /*background-color:red ;*/
+    height: calc(var(--header-heigth)+0.875rem);
+    display: flex;
+    align-items: flex-end;
+}
+
+.nav__list {
+    display: flex;
+    column-gap: 3.25rem;
+}
+
+.nav__links {
+    color: #fff;
+    font-weight: var(--boldx);
+    font-family: var(--mono-font);
+    text-transform: uppercase;
+    position: relative;
+    transition: 0.3s;
+}
+.nav__links:hover{
+    opacity: 0.5;
+}
+.nav__list::after{
+content: '';
+position: absolute;
+bottom: 0;
+right: -0.5rem;
 }
